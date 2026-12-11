@@ -1,8 +1,10 @@
-title: Global aeDNA Database
+title: Global aeDNA
 description: Repository to for documentation associated with the Global Ancient Environmental DNA Database (GlaD), a Neotoma constituent database
 theme: just-the-docs
 
 url: https://ljwalker.github.io/GlaD/
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Neotoma: https://www.neotomadb.org 
+  FAIRe: https://fair-edna.github.io/index.html
+  GitHub Repo: https://github.com/ljwalker/GlaD
