@@ -1,0 +1,10 @@
+# Ignore all Jekyll-generated website files
+_site/
+
+# Ignore Jekyll cache files
+.jekyll-cache/
+.jekyll-metadata
+
+# Ignore Bundler files
+.bundle/
+vendor/
