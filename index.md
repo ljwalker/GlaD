@@ -7,7 +7,8 @@ last_modified_by: Lindsay Walker
 last_modified_at: 2026-12-11
 ---
 
-⚠️ 🚧 🏗️ **This website is under construction!** 🚧 👷‍♀️ ⚠️
+{: .warning }
+**This website is under construction!** 👷‍♀️ 🏗️ 
 
 # GlaD Community Documentation
 Welcome to the central repository for information about the Global Ancient Environmental DNA (aeDNA) Database (GlaD), an aspiring constituent database of Neotoma.  
