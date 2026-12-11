@@ -5,7 +5,7 @@ layout: home
 
 ⚠️ 🚧 🏗️ **This website is under construction!** 🚧 👷‍♀️ ⚠️
 
-# GlaD Community Documentation
+# GlaD Community Documentation (Test)
 Welcome to the central repository for information about the Global Ancient Environmental DNA (aeDNA) Database (GlaD), an aspiring constituent database of Neotoma.  
 
 ## Community
