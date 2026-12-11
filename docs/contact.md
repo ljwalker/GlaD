@@ -1,10 +1,8 @@
 ---
-title: Contact
+title: Related resources
 layout: home
 nav_order: 50
-
 ---
 
-# Contact
-
-Here is some information about the GlaD Data Stewards...
+# Related resources
+Here is information maintined by other Neotoma Constituent Databases (etc)..

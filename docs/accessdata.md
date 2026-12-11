@@ -1,14 +1,14 @@
 ---
-title: Use GlaD Data
+title: Access data
 layout: home
 nav_order: 30
 
 ---
 
-# How to access data in GlaD
+# How to access data
 
 You can use data in GlaD by...
 
-## How to cite GlaD
+# How to cite
 
 Please cite the data in GlaD by...

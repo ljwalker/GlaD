@@ -1,10 +1,12 @@
 ---
-title: Contribute Data
+title: Contribute data
 layout: home
 nav_order: 20
 
 ---
 
-# How to contribute data
+# Why contribute data? 
+Here's why...
 
+# How to contribute data
 You can contribute data to GlaD by...

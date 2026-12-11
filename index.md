@@ -10,12 +10,15 @@ last_modified_at: 2026-12-11
 {: .warning }
 **This website is under construction!** 👷‍♀️ 🏗️ 
 
-# GlaD Community Documentation
-Welcome to the central repository for information about the Global Ancient Environmental DNA (aeDNA) Database (GlaD), an aspiring constituent database of Neotoma.  
+# GlaD: Global aeDNA Data Community
+Welcome to the central repository for Neotoma's ancient environmental DNA (aeDNA) data mobilization initiave.
 
-## Database scope
+## What is GlaD?
+Introductory content here...
 
-The following data are in scope for GlaD:
+## GlaD scope
+
+The following data are in scope for the GlaD database:
 
 | Parameter | Description          |
 |:-------------|:------------------|
