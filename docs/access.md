@@ -5,10 +5,10 @@ nav_order: 30
 
 ---
 
-# How to access data
+# Access data
 
+## How to access data
 You can use data in GlaD by...
 
-# How to cite
-
+## How to cite
 Please cite the data in GlaD by...

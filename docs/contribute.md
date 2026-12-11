@@ -5,8 +5,10 @@ nav_order: 20
 
 ---
 
-# Why contribute data? 
+# Contribute data
+
+## Why contribute data
 Here's why...
 
-# How to contribute data
+## How to contribute data
 You can contribute data to GlaD by...

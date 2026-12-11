@@ -6,8 +6,16 @@ nav_order: 10
 ---
 
 # Community
-## Who maintains GlaD?
 Here is some information about who maintains, contributes to, and uses GlaD...
 
-## Community faciliators
-Contact information
+## Technical support
+TBD
+
+## Community governance
+TBD
+
+## Code of conduct
+TBD
+
+## Contact
+TBD
