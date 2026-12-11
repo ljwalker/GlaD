@@ -1,5 +1,5 @@
 ---
-title: Sustain
+title: Sustainability
 
 layout: home
 nav_order: 40
