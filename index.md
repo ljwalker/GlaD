@@ -10,7 +10,7 @@ last_modified_at: 2026-12-11
 {: .warning }
 **This website is under construction!** 👷‍♀️ 🏗️ 
 
-# GlaD: Global aeDNA Data Community
+# GlaD Community Documentation
 Welcome to the central repository for Neotoma's ancient environmental DNA (aeDNA) data mobilization initiave.
 
 ## What is GlaD?
