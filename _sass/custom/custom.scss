@@ -1,0 +1,177 @@
+// GlaD custom stylesheet for Just the Docs
+// Place at _sass/custom/custom.scss
+// Keep color_scheme: nil in _config.yml.
+
+$ice-blue: #b0d7e6;
+$sky-blue: #8bc2d6;
+$cyan: #019bba;
+$ocean: #0186a5;
+$deep-teal: #017290;
+$deeper-teal: #003645;
+$black: #000000;
+$white: #ffffff;
+
+// Sidebar: image with backup background color
+.side-bar {
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.8),
+      rgba(0, 0, 0, 0.2)
+    ),
+    url("/GlaD/assets/images/sidebar-background.jpg")
+      center / cover no-repeat !important;
+  color: #ffffff;
+}
+
+.side-bar .site-title,
+.side-bar .site-title:hover,
+.side-bar .nav-list .nav-list-link {
+  color: $white;
+}
+
+// Light hover/active backgrounds use black text.
+.side-bar .nav-list .nav-list-link:hover,
+.side-bar .nav-list .nav-list-link.active {
+  background-color: $ice-blue;
+  color: $black;
+}
+
+// Nested navigation expanders and sidebar controls.
+.side-bar .nav-list .nav-list-expander {
+  color: $white;
+}
+.side-bar .nav-list .nav-list-expander:hover {
+  background-color: $ice-blue;
+  color: $black;
+}
+
+// White reading surface, black body text.
+body,
+.main-content-wrap {
+  background-color: $white;
+  color: $black;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  color: $deep-teal;
+}
+
+// Links are underlined so color is not the only cue.
+.main-content a {
+  color: $black;
+  text-decoration: underline;
+  text-decoration-color: $ocean;
+  text-underline-offset: 2px;
+}
+.main-content a:hover {
+  background-color: $ice-blue;
+  color: $black;
+  text-decoration-color: $black;
+}
+
+// Tables and dividers.
+.main-content th {
+  background-color: $sky-blue;
+  color: $black;
+}
+.main-content hr,
+.site-footer {
+  border-color: $sky-blue;
+}
+.main-content blockquote {
+  border-left-color: $cyan;
+}
+
+// Buttons: deep teal with white text; light hover with black text.
+.main-content .btn {
+  background-color: $deep-teal;
+  color: $white;
+}
+.main-content .btn:hover {
+  background-color: $ice-blue;
+  color: $black;
+}
+
+// Visible focus on both light and dark backgrounds.
+.side-bar a:focus-visible,
+.side-bar button:focus-visible {
+  outline: 3px solid $white;
+  outline-offset: 2px;
+}
+.main-content a:focus-visible,
+.main-content button:focus-visible {
+  outline: 3px solid $deep-teal;
+  outline-offset: 2px;
+}
+
+// ==========================================
+// HEADER LINKS
+// ==========================================
+
+// Header background
+.main-header {
+  background-color: #b0d7e6;
+}
+
+// Auxiliary navigation links
+.aux-nav .aux-nav-list-item a {
+  color: #017290;
+  text-decoration: none;
+}
+
+// ==========================================
+// FOOTER LINKS
+// ==========================================
+
+// Footer background and text
+.site-footer {
+  background-color: none;
+  color: #868686;
+}
+
+// Footer hyperlinks
+.site-footer a {
+  color: #868686;
+  text-decoration: none;
+  text-decoration-color: #0186a5;
+  text-underline-offset: 2px;
+}
+
+// Hover
+.site-footer a:hover {
+  color: #000000;
+  background-color: #b0d7e6;
+  text-decoration-color: #000000;
+}
+
+// Keyboard focus
+.site-footer a:focus-visible {
+  color: #000000;
+  background-color: #b0d7e6;
+}
+
+// ==========================================
+// HEADING ANCHOR LINK ICONS
+// ==========================================
+
+// Change heading link icon color
+.main-content .anchor-heading svg {
+  color: #019e74;
+}
+
+// ==========================================
+// HEADING ANCHOR LINK ICONS
+// ==========================================
+
+// Change heading link icon color
+.main-content .anchor-heading svg {
+  color: #019bba;
+}
+
+// Change icon color on hover
+.main-content .anchor-heading:hover svg {
+  color: #019bba;
+}
