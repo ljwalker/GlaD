@@ -16,7 +16,8 @@
 title: Global aeDNA
 description: Repository for documenting the Global Ancient Environmental DNA Database
 theme: just-the-docs
-url: https://ljwalker.github.io/GlaD
+url: "https://ljwalker.github.io"
+baseurl: "/GlaD"
 repository: ljwalker/GlaD # for github-metadata
 
 defaults:
