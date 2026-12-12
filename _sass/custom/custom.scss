@@ -175,3 +175,25 @@ body,
 .main-content .anchor-heading:hover svg {
   color: #019bba;
 }
+
+// ==========================================
+// SIDEBAR WIDTH
+// ==========================================
+
+// Set sidebar width
+$nav-width: 350px;
+
+// Adjust sidebar
+@media (min-width: 50rem) {
+
+  .side-bar {
+    width: $nav-width;
+    min-width: $nav-width;
+  }
+
+  // Move main content to match sidebar width
+  .main {
+    margin-left: $nav-width;
+  }
+
+}
