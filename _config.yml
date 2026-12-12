@@ -13,8 +13,8 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Global aeDNA
-description: Repository for documenting the Global Ancient Environmental DNA Database
+title: GlaD
+description: Documentation for the Global Ancient Environmental DNA (GlaD) Community and Database
 theme: just-the-docs
 url: "https://ljwalker.github.io"
 baseurl: "/GlaD"
@@ -45,7 +45,7 @@ favicon_ico: "/assets/images/favicon.ico"
 back_to_top: true
 back_to_top_text: "Back to top"
 
-footer_content: 'NOTE: This website is under construction!👷‍♀️🏗️ '
+# footer_content: 'NOTE: This website is under construction!👷‍♀️🏗️ '
 
 # Footer last edited timestamp
 last_edit_timestamp: true # show or hide edit time - page must have `last_modified_date` defined in the frontmatter
